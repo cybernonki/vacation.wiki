@@ -15,7 +15,6 @@ Vagrant.configure("2") do |config|
   config.vm.provision "shell", inline: $get_compose
 end
 
- # dockerとdocker-compose(v2.6.0)のインストール
   $get_compose = <<-'SCRIPT'
   sudo apt update
   sudo apt install -y \
